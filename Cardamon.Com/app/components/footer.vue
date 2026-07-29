@@ -1,7 +1,9 @@
 <template>
-    <footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
-  <aside>
-    <p>Copyright © {new Date().getFullYear()} - All right reserved by ACME Industries Ltd</p>
-  </aside>
-</footer>
+  <footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
+    <article>
+      <time datetime="2020">© 2026 Cardamon.art</time>
+      <p>All Rights Reserved</p>
+      
+    </article>
+  </footer>
 </template>

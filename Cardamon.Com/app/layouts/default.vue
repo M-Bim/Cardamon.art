@@ -1,10 +1,11 @@
 <template>
     <div>
         <Nav />
-        <Header />
         <Main>
             <slot />
         </Main>
-        <Footer />
+        <Header />
+      
     </div>
+    <Footer />
 </template>
