@@ -12,8 +12,7 @@ export default defineNuxtConfig({
     },
   },
 
-  css: ['~/assets/css/main.css'],
-
+   css: ['~/assets/css/main.css'],
   components: [
     {
       path: "~/components",
@@ -21,5 +20,19 @@ export default defineNuxtConfig({
     },
   ],
 
-  modules: ["nuxt-studio", "@nuxt/content", "@nuxt/image"],
+  modules: [
+    "nuxt-studio",
+    "@nuxt/content",
+    "@nuxt/image",
+    "@vue-player/nuxt",
+  ],
+
+  studio: {
+    repository: {
+      provider: "github",
+      owner: "M-Bim",
+      repo: "Cardamon.art",
+      branch: "main",
+    },
+  },
 });

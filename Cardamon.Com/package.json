@@ -11,10 +11,12 @@
   },
   "dependencies": {
     "@nuxt/content": "^3.15.2",
-    "@nuxt/image": "^2.0.0",
+    "@nuxt/image": "^2.1.0",
+    "@nuxtjs/cloudinary": "^4.0.0",
     "@tailwindcss/vite": "^4.3.3",
+    "@vue-player/nuxt": "^0.1.6",
     "@yui540/comimi": "^0.3.7",
-    "nuxt": "^4.5.0",
+    "nuxt": "^4.7.1",
     "nuxt-studio": "1.7.0",
     "tailwindcss": "^4.3.3",
     "vidstack": "^1.15.6",
@@ -23,6 +25,6 @@
     "vuepress-plugin-components": "^2.0.0-rc.107"
   },
   "devDependencies": {
-    "daisyui": "^5.7.0"
+    "daisyui": "^5.7.16"
   }
 }

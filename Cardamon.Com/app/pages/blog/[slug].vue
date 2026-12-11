@@ -4,10 +4,10 @@
 const route = useRoute()
 
 // 2. Extract the slug parameter from the URL (e.g., "nike-air-max")
-const blogSlug = route.params.slug
+const blogSlug = Array.isArray(route.params.slug) ? route.params.slug[0] : route.params.slug
 
 // 3. Fetch data from your backend API using the slug
-const { data: blogData, error } = await useFetch(`/api/${blogSlug}`)
+const { data: blogData, error } = await useFetch(() => `/api/blog/${blogSlug}`)
 </script>
 
 <template>

@@ -19,8 +19,8 @@
         <li><NuxtLink to="/animations">Animations</NuxtLink></li>
         <li><NuxtLink to="/characters">Characters</NuxtLink></li>
         <li><NuxtLink to="/blog">Blog</NuxtLink></li>
-        <li><NuxtLink to="/about">About</NuxtLink></li>
         <li><NuxtLink to="/contact">Contact</NuxtLink></li>
+        <li><NuxtLink to="/about">About</NuxtLink></li>
       </ul>
     </div>
     
